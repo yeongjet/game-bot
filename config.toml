@@ -1,0 +1,7 @@
+[obs]
+password = "nnpSukIwAO4IHu6p"
+scene_name = "1"
+
+[serial_port]
+port = "COM4"
+baud_rate = 115200
